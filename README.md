@@ -1,9 +1,8 @@
-# Lighting and Solar-Shading Control: BMS Strategies on Home Hardware (Design Stage)
-
+# Lighting and Solar-Shading Control: BMS Strategies on Home Hardware
 **Lighting control and façade/solar-shading control written as BMS strategies and implemented on existing home equipment: occupancy- and daylight-driven lighting, time schedules and scenes on the lighting systems, and motorised blinds that manage solar gain in coordination with heating and cooling, so the blinds help the HVAC rather than fighting it.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-lighting%20%26%20shading-blue)
 ![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
 
